@@ -43,7 +43,7 @@ a:hover { color: #FFD08A; }
 /* ---------- top bar ---------- */
 .bar { max-width: 1120px; margin: 0 auto; padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .mark { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 800 1.35rem/1 var(--display); letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; }
-.mark svg { width: 30px; height: 30px; flex: none; }
+.mark img { width: 30px; height: 30px; flex: none; border-radius: 7px; }
 .bar nav { display: flex; gap: 22px; }
 .bar nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; white-space: nowrap; padding: 10px 0; }
 .bar nav a:hover { color: var(--text); }
