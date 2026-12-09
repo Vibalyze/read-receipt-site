@@ -69,14 +69,13 @@ a:hover { color: #FFD08A; }
 .lede { font-size: 1.15rem; color: var(--text); max-width: 33rem; margin: 0 0 32px; }
 .lede em { font-style: normal; color: var(--cyan); }
 .get { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
-.badge-slot {
-  /* PLACEHOLDER: replace with Apple's official "Download on the App Store" badge (SVG from
-     tools.applemarketingtools.com, black version, 40px tall min) and the real app URL with ct=site. */
-  display: inline-flex; flex-direction: column; justify-content: center; height: 54px; padding: 0 20px;
-  border: 1.5px dashed var(--muted); border-radius: 10px; color: var(--text); text-decoration: none; line-height: 1.15;
-}
-.badge-slot small { color: var(--muted); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; }
-.badge-slot strong { font-size: 1.05rem; font-weight: 600; }
+/* Official store badges (brand/), same height, side by side, wrapping on narrow screens.
+   The img width/height attributes reserve the space, so nothing moves while they load.
+   Android visitors get Google Play first (html[data-os=android], set in <head> before paint). */
+.stores { display: flex; flex-wrap: wrap; gap: 12px; }
+.store { display: block; flex: none; line-height: 0; border-radius: 9px; }
+.store img { display: block; height: 54px; width: auto; }
+html[data-os="android"] .store.android { order: -1; }
 .get p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 
 /* the found phone (an illustration made of HTML, not a screenshot) */
@@ -145,6 +144,17 @@ a:hover { color: #FFD08A; }
 .contact h3 { margin: 0 0 6px; font-size: 1rem; font-weight: 600; color: var(--cyan); }
 .contact p { margin: 0; color: var(--muted); }
 
+/* ---------- final download ---------- */
+.final {
+  border-top: 1px solid var(--line); text-align: center;
+  background: radial-gradient(40rem 22rem at 50% 115%, rgba(242, 162, 58, 0.16), transparent 70%), var(--asphalt);
+}
+.final .wrap { padding: 80px 24px 88px; }
+.final h2 { font: 800 clamp(2.2rem, 4.6vw, 3.3rem)/1 var(--display); text-transform: uppercase; margin: 0 0 12px; text-wrap: balance; }
+.final p { color: var(--muted); margin: 0 0 30px; }
+.final .get, .final .stores { justify-content: center; }
+.final.page { border-top: 0; min-height: calc(100vh - 80px); }  /* get/: the glow sits at the bottom of the screen */
+
 /* ---------- footer ---------- */
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.88rem; }
 footer .wrap { padding: 36px 24px 48px; }
@@ -182,6 +192,7 @@ footer nav a { margin-right: 18px; white-space: nowrap; display: inline-block; p
   .bar nav { gap: 16px; }
   .bar nav a { font-size: 0.9rem; }
   .mark { font-size: 1.15rem; }
+  .store img { height: 48px; }
   .more .facts { grid-template-columns: 1fr; }
 }
 @media (max-width: 360px) {
@@ -194,5 +205,5 @@ footer nav a { margin-right: 18px; white-space: nowrap; display: inline-block; p
   @keyframes arrive { from { opacity: 0; transform: translateY(-10px) scale(0.98); } }
 }
 @media (forced-colors: active) {
-  .steps li, .note, .badge-slot { border: 1px solid CanvasText; }
+  .steps li, .note { border: 1px solid CanvasText; }
 }
