@@ -114,7 +114,7 @@ html[data-os="android"] .store.android { order: -1; }
 /* ---------- how it works: the case board ---------- */
 .board { background: var(--glass); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 88px 24px; }
-.board h2, .more h2 { font: 800 clamp(2.2rem, 4.6vw, 3.3rem)/1 var(--display); text-transform: uppercase; margin: 0 0 12px; }
+.board h2, .more h2, .faq h2 { font: 800 clamp(2.2rem, 4.6vw, 3.3rem)/1 var(--display); text-transform: uppercase; margin: 0 0 12px; }
 .board .sub { color: var(--muted); margin: 0 0 48px; max-width: 36rem; }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; position: relative; }
 .steps li {
@@ -144,6 +144,15 @@ html[data-os="android"] .store.android { order: -1; }
 .contact h3 { margin: 0 0 6px; font-size: 1rem; font-weight: 600; color: var(--cyan); }
 .contact p { margin: 0; color: var(--muted); }
 
+/* ---------- questions ---------- */
+.faq { border-top: 1px solid var(--line); }
+.faq .wrap { padding-top: 72px; padding-bottom: 72px; }
+.faq .qa { max-width: 46rem; margin-top: 22px; }
+.faq details, .doc details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+.faq summary, .doc summary { cursor: pointer; font-weight: 600; color: var(--text); }
+.faq details p, .doc details p { margin: 10px 0 0; }
+.faq details p { color: var(--muted); }
+
 /* ---------- final download ---------- */
 .final {
   border-top: 1px solid var(--line); text-align: center;
@@ -172,9 +181,6 @@ footer nav a { margin-right: 18px; white-space: nowrap; display: inline-block; p
 .doc .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 28px; }
 .doc .key { background: var(--glass); border: 1px solid var(--line); border-left: 3px solid var(--amber); border-radius: 8px; padding: 16px 20px; margin: 0 0 8px; }
 .doc .key p { margin: 0; color: var(--text); }
-.doc details { border-bottom: 1px solid var(--line); padding: 14px 0; }
-.doc summary { cursor: pointer; font-weight: 600; color: var(--text); }
-.doc details p { margin: 10px 0 0; }
 
 /* ---------- small screens ---------- */
 @media (max-width: 880px) {

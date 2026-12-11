@@ -1,6 +1,6 @@
 # Phone Noir
 
-> Phone Noir is a phone detective game for iPhone and Android by Vibalyze (Tallinn, Estonia). A phone comes in on the night bus and its owner never made it home. You are the night clerk at Lost Property: crack the passcode, read texts, photos, notes, mail, calls, maps and bank statements, answer Magda's questions, pin evidence to the case board and name the killer. Rated 17+.
+> Phone Noir is a free murder mystery detective game played on a found phone, for iPhone and Android, by Vibalyze (Tallinn, Estonia). A phone comes in on the night bus and its owner never made it home. You are the night clerk at Lost Property: crack the passcode, read texts, photos, notes, mail, calls, maps and bank statements, answer Magda's questions, pin evidence to the case board and name the killer. Rated 17+.
 
 - [Home](https://phonenoir.com/): what the game is and how a case works
 - [Support](https://phonenoir.com/support.html): help and contact
